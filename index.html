@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PoliSci Hub – Your Gateway to Political Science Learning. An interactive platform for BA Political Science students with courses, debates, quizzes, and career guidance.">
+  <meta name="keywords" content="Political Science, BA, UPSC, Courses, Debates, Career, Learning">
+  <title>PoliSci Hub – Your Gateway to Political Science Learning</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>">
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="header" id="header">
+    <nav class="nav">
+      <a href="#hero" class="nav-logo">
+        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="18" cy="18" r="17" stroke="#c9a84c" stroke-width="2"/>
+          <path d="M18 4 L18 32 M10 10 L26 10 M8 18 L28 18 M10 26 L26 26" stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M18 6 L12 14 H24 Z" fill="#c9a84c" opacity="0.3"/>
+        </svg>
+        <span class="nav-logo-text">Poli<span>Sci</span> Hub</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#course-guide">Courses</a>
+        <a href="#resources">Resources</a>
+        <a href="#interactive">Interactive</a>
+        <a href="#careers">Careers</a>
+        <a href="#community">Community</a>
+        <a href="#newsletter" class="nav-cta">Join Us</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-particles" id="heroParticles"></div>
+
+    <!-- Decorative SVG -->
+    <div class="hero-visual">
+      <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+        <!-- Parliament Dome -->
+        <ellipse cx="250" cy="350" rx="200" ry="30" fill="rgba(201,168,76,0.1)"/>
+        <rect x="80" y="280" width="340" height="70" rx="5" fill="rgba(201,168,76,0.15)" stroke="rgba(201,168,76,0.3)" stroke-width="1"/>
+        <rect x="100" y="250" width="300" height="30" rx="3" fill="rgba(201,168,76,0.1)" stroke="rgba(201,168,76,0.2)" stroke-width="1"/>
+        <!-- Columns -->
+        <rect x="120" y="280" width="15" height="70" fill="rgba(201,168,76,0.2)"/>
+        <rect x="170" y="280" width="15" height="70" fill="rgba(201,168,76,0.2)"/>
+        <rect x="220" y="280" width="15" height="70" fill="rgba(201,168,76,0.2)"/>
+        <rect x="270" y="280" width="15" height="70" fill="rgba(201,168,76,0.2)"/>
+        <rect x="320" y="280" width="15" height="70" fill="rgba(201,168,76,0.2)"/>
+        <rect x="365" y="280" width="15" height="70" fill="rgba(201,168,76,0.2)"/>
+        <!-- Dome -->
+        <path d="M150 250 Q250 120 350 250" fill="none" stroke="rgba(201,168,76,0.3)" stroke-width="2"/>
+        <path d="M180 250 Q250 150 320 250" fill="rgba(201,168,76,0.05)" stroke="rgba(201,168,76,0.2)" stroke-width="1"/>
+        <line x1="250" y1="140" x2="250" y2="120" stroke="rgba(201,168,76,0.4)" stroke-width="2"/>
+        <circle cx="250" cy="115" r="8" fill="rgba(201,168,76,0.2)" stroke="rgba(201,168,76,0.4)" stroke-width="1"/>
+        <!-- Globe lines -->
+        <circle cx="250" cy="115" r="50" fill="none" stroke="rgba(201,168,76,0.08)" stroke-width="1"/>
+        <circle cx="250" cy="115" r="80" fill="none" stroke="rgba(201,168,76,0.05)" stroke-width="1"/>
+        <!-- Scales of Justice -->
+        <g transform="translate(400, 180)" opacity="0.3">
+          <line x1="0" y1="0" x2="0" y2="-40" stroke="#c9a84c" stroke-width="1.5"/>
+          <line x1="-25" y1="0" x2="25" y2="0" stroke="#c9a84c" stroke-width="1.5"/>
+          <path d="M-25 0 L-20 15 L-30 15 Z" fill="none" stroke="#c9a84c" stroke-width="1"/>
+          <path d="M25 0 L30 15 L20 15 Z" fill="none" stroke="#c9a84c" stroke-width="1"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          🏛️ <span>BA Political Science Platform</span>
+        </div>
+        <h1>Your Gateway to <span class="highlight">Political Science</span> Learning</h1>
+        <p>Explore courses, engage in debates, ace your exams, and chart your career path — all on one powerful, interactive platform built for aspiring political scientists.</p>
+        <div class="hero-buttons">
+          <a href="#course-guide" class="btn btn-primary">📚 Explore Courses</a>
+          <a href="#interactive" class="btn btn-secondary">💬 Join Debates</a>
+          <a href="#careers" class="btn btn-secondary">🚀 Career Pathways</a>
+        </div>
+      </div>
+
+      <div class="stats-bar">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <span class="stat-number" data-count="120">0</span>
+            <span class="stat-label">Study Resources</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="45">0</span>
+            <span class="stat-label">Video Lectures</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="500">0</span>
+            <span class="stat-label">Quiz Questions</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="2000">0</span>
+            <span class="stat-label">Active Students</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2a8 8 0 100 16 8 8 0 000-16zM9 7a1 1 0 112 0v1a1 1 0 11-2 0V7zm1 8a1 1 0 100-2 1 1 0 000 2z"/></svg>
+          About the Course
+        </div>
+        <h2 class="section-title">Why Political Science Matters</h2>
+        <p class="section-subtitle">Understanding politics isn't just academic — it's essential to shaping the world we live in.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h3>Empower Yourself with Knowledge of Governance & Society</h3>
+          <p>Political Science is the study of power, governance, and public policy. From understanding how democracies function to analyzing international relations, this discipline equips you with critical thinking skills that are invaluable in every career.</p>
+          <p>Our platform provides a comprehensive ecosystem for BA Political Science students — from semester-wise study materials to interactive debates and career guidance.</p>
+
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="about-feature-icon blue">📖</div>
+              <div>
+                <h4>Structured Syllabus</h4>
+                <p>Semester-wise curriculum with clear learning paths</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon maroon">🎯</div>
+              <div>
+                <h4>Exam Preparation</h4>
+                <p>Past papers, quizzes, and revision flashcards</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon gold">💬</div>
+              <div>
+                <h4>Live Debates</h4>
+                <p>Engage with peers on trending political topics</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon blue">🎓</div>
+              <div>
+                <h4>Career Guidance</h4>
+                <p>UPSC prep, internships, and alumni mentorship</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual reveal">
+          <div class="about-card">
+            <div class="about-card-content">
+              <h3>📋 BA Political Science Syllabus</h3>
+              <p>Our curriculum covers foundational theories, comparative politics, international relations, Indian government, public administration, and contemporary political issues across 6 semesters.</p>
+              <a href="#course-guide" class="syllabus-link">
+                View Full Syllabus →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COURSE GUIDE ===== -->
+  <section class="section course-guide" id="course-guide">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V14a1 1 0 11-2 0V4.804z"/></svg>
+          Course Guide
+        </div>
+        <h2 class="section-title">Semester-Wise Curriculum</h2>
+        <p class="section-subtitle">Navigate through your BA Political Science journey with our organized course structure.</p>
+      </div>
+
+      <div class="semester-tabs reveal">
+        <button class="semester-tab active" data-semester="sem1">Semester 1</button>
+        <button class="semester-tab" data-semester="sem2">Semester 2</button>
+        <button class="semester-tab" data-semester="sem3">Semester 3</button>
+        <button class="semester-tab" data-semester="sem4">Semester 4</button>
+        <button class="semester-tab" data-semester="sem5">Semester 5</button>
+        <button class="semester-tab" data-semester="sem6">Semester 6</button>
+      </div>
+
+      <!-- Semester 1 -->
+      <div class="semester-content active" id="sem1">
+        <div class="course-grid">
+          <div class="course-card">
+            <div class="course-card-code">PSC 101</div>
+            <h3>Introduction to Political Science</h3>
+            <p>Foundations of political thought, concepts of state, sovereignty, and political systems.</p>
+            <div class="course-card-meta">
+              <span>📄 6 Units</span>
+              <span>⏱ 90 Hours</span>
+              <span>📝 Theory</span>
+            </div>
+          </div>
+          <div class="course-card">
+            <div class="course-card-code">PSC 102</div>
+            <h3>Western Political Thought</h3>
+            <p>From Plato to Marx — explore the ideas that shaped modern political philosophy.</p>
+            <div class="course-card-meta">
+              <span>📄 5 Units</span>
+              <span>⏱ 75 Hours</span>
+              <span>📝 Theory</span>
+            </div>
+          </div>
+          <div class="course-card">
+            <div class="course-card-code">PSC 103</div>
+            <h3>Indian Constitution & Politics</h3>
+            <p>The making of the Constitution, fundamental rights, directive principles, and federalism.</p>
+            <div class="course-card-meta">
+              <span>📄 6 Units</span>
+              <span>⏱ 90 Hours</span>
+              <span>📝 Theory</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Semester 2 -->
+      <div class="semester-content" id="sem2">
+        <div class="course-grid">
+          <div class="course-card">
+            <div class="course-card-code">PSC 201</div>
+            <h3>Comparative Government & Politics</h3>
+            <p>Comparative analysis of political systems: UK, USA, China, and Switzerland.</p>
+            <div class="course-card-meta">
+              <span>📄 5 Units</span>
+              <span>⏱ 75 Hours</span>
+              <span>📝 Theory</span>
+            </div>
+          </div>
+          <div class="course-card">
+            <div class="course-card-code">PSC 202</div>
+            <h3>Indian Political Thought</h3>
+            <p>From Kautilya to Ambedkar — a deep dive into India's own political thinkers.</p>
+            <div class="course-card-meta">
+              <span>📄 5 Units</span>
+              <span>⏱ 75 Hours</span>
+              <span>📝 Theory</span>
+            </div>
+          </div>
+          <div class="course-card">
+            <div class="course-card-code">PSC 203</div>
+            <h3>Political Sociology</h3>
+            <p>The interplay of politics and society: caste, class, religion, and political participation.</p>
+            <div class="course-card-meta">
+              <span>📄 5 Units</span>
+              <span>⏱ 75 Hours</span>
+              <span>📝 Theory</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Semester 3 -->
+      <div class="semester-content" id="sem3">
+        <div class="course-grid">
+          <div class="course-card">
+            <div class="course-card-code">PSC 301</div>
+            <h3>International Relations</h3>
+            <p>Theories of IR, Cold War, post-Cold War order, and contemporary global politics.</p>
+            <div class="course-card-meta">
+              <span>📄 6 Units</span>
+              <span>⏱ 90 Hours</span>
+              <span>📝 Theory</span>
+            </div>
+          </div>
+          <div class="course-card">
+            <div class="course-card-code">PSC 302</div>
+            <h3>Public Administration</h3>
+            <p>Principles of public administration, bureaucracy, and governance in democratic societies.</p>
+            <div class="course-card-meta">
+              <span>📄 5 Units</span>
+              <span>⏱ 75 Hours</span>
+              <span>📝 Theory</span>
+            </div>
+          </div>
+          <div class="course-card">
+            <div class="course-card-code">PSC 303</div>
+            <h3>Political Ideologies</h3>
+            <p>Liberalism, socialism, Marxism, fascism, feminism, and environmentalism.</p>
+            <div class="course-card-meta">
+              <span>📄 6 Units</span>
+              <span>⏱ 75 Hours</span>
+              <span>📝 Theory</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Semester 4 -->
+      <div class="semester-content" id="sem4">
+        <div class="course-grid">
+          <div class="course-card">
+            <div class="course-card-code">PSC 401</div>
+            <h3>Indian Foreign Policy</h3>
+            <p>India's role in global affairs, NAM, relations with USA, China, Pakistan, and SAARC.</p>
+            <div class="course-card-meta">
+              <span>📄 5 Units</span>
+              <span>⏱ 75 Hours</span>
+              <span>📝 Theory</span>
+            </div>
+          </div>
+          <div class="course-card">
+            <div class="course-card-code">PSC 402</div>
+            <h3>Local Self-Government</h3>
+            <p>Panchayati Raj, municipal governance, 73rd & 74th Constitutional amendments.</p>
+            <div class="course-card-meta">
+              <span>📄 5 Units</span>
+              <span>⏱ 75 Hours</span>
+              <span>📝 Theory</span>
+            </div>
+          </div>
+          <div class="course-card">
+            <div class="course-card-code">PSC 403</div>
+            <h3>Human Rights & Global Justice</h3>
+            <p>Universal Declaration, refugee rights, humanitarian intervention, and global governance.</p>
+            <div class="course-card-meta">
+              <span>📄 5 Units</span>
+              <span>⏱ 75 Hours</span>
+              <span>📝 Theory</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Semester 5 -->
+      <div class="semester-content" id="sem5">
+        <div class="course-grid">
+          <div class="course-card">
+            <div class="course-card-code">PSC 501</div>
+            <h3>Research Methodology in Political Science</h3>
+            <p>Qualitative & quantitative methods, survey design, data analysis, and report writing.</p>
+            <div class="course-card-meta">
+              <span>📄 5 Units</span>
+              <span>⏱ 75 Hours</span>
+              <span>📝 Practical</span>
+            </div>
+          </div>
+          <div class="course-card">
+            <div class="course-card-code">PSC 502</div>
+            <h3>Gender & Politics</h3>
+            <p>Women's political participation, feminist political thought, and policy perspectives.</p>
+            <div class="course-card-meta">
+              <span>📄 5 Units</span>
+              <span>⏱ 75 Hours</span>
+              <span>📝 Theory</span>
+            </div>
+          </div>
+          <div class="course-card">
+            <div class="course-card-code">PSC 503</div>
+            <h3>Contemporary Political Issues</h3>
+            <p>Terrorism, environmental politics, migration, digital democracy, and populism.</p>
+            <div class="course-card-meta">
+              <span>📄 4 Units</span>
+              <span>⏱ 60 Hours</span>
+              <span>📝 Seminar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Semester 6 -->
+      <div class="semester-content" id="sem6">
+        <div class="course-grid">
+          <div class="course-card">
+            <div class="course-card-code">PSC 601</div>
+            <h3>Dissertation / Project Work</h3>
+            <p>Independent research on a political science topic under faculty guidance.</p>
+            <div class="course-card-meta">
+              <span>📄 Project</span>
+              <span>⏱ 150 Hours</span>
+              <span>📝 Research</span>
+            </div>
+          </div>
+          <div class="course-card">
+            <div class="course-card-code">PSC 602</div>
+            <h3>Global Governance & Institutions</h3>
+            <p>United Nations, WTO, IMF, World Bank, and regional organizations.</p>
+            <div class="course-card-meta">
+              <span>📄 5 Units</span>
+              <span>⏱ 75 Hours</span>
+              <span>📝 Theory</span>
+            </div>
+          </div>
+          <div class="course-card">
+            <div class="course-card-code">PSC 603</div>
+            <h3>Electoral Politics in India</h3>
+            <p>Election Commission, electoral reforms, party systems, and voting behavior.</p>
+            <div class="course-card-meta">
+              <span>📄 5 Units</span>
+              <span>⏱ 75 Hours</span>
+              <span>📝 Theory</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recommended Readings -->
+      <div class="readings-section reveal">
+        <h3 style="text-align:center; color: var(--deep-blue); margin-bottom: var(--space-xl); font-size: 1.4rem;">📖 Recommended Readings</h3>
+        <div class="readings-grid">
+          <div class="reading-card">
+            <div class="reading-cover" style="background: linear-gradient(135deg, var(--deep-blue), var(--maroon));">📘</div>
+            <div class="reading-info">
+              <h4>An Introduction to Political Theory</h4>
+              <p>O.P. Gauba — Essential for BA foundations</p>
+            </div>
+          </div>
+          <div class="reading-card">
+            <div class="reading-cover" style="background: linear-gradient(135deg, var(--maroon), #c44d66);">📕</div>
+            <div class="reading-info">
+              <h4>Indian Polity</h4>
+              <p>M. Laxmikanth — UPSC & university exams</p>
+            </div>
+          </div>
+          <div class="reading-card">
+            <div class="reading-cover" style="background: linear-gradient(135deg, #2a4a7f, var(--deep-blue));">📗</div>
+            <div class="reading-info">
+              <h4>International Relations</h4>
+              <p>Pavneet Singh — Theories & contemporary IR</p>
+            </div>
+          </div>
+          <div class="reading-card">
+            <div class="reading-cover" style="background: linear-gradient(135deg, var(--gold), #8B6914);">📙</div>
+            <div class="reading-info">
+              <h4>Western Political Thought</h4>
+              <p>Brian Nelson — Plato to contemporary thinkers</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LEARNING RESOURCES ===== -->
+  <section class="section learning-resources" id="resources">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M7 3a1 1 0 000 2h6a1 1 0 100-2H7zM4 7a1 1 0 011-1h10a1 1 0 110 2H5a1 1 0 01-1-1zM2 11a2 2 0 012-2h12a2 2 0 012 2v4a2 2 0 01-2 2H4a2 2 0 01-2-2v-4z"/></svg>
+          Learning Resources
+        </div>
+        <h2 class="section-title">Everything You Need to Succeed</h2>
+        <p class="section-subtitle">From class notes to video lectures — access all your study materials in one place.</p>
+      </div>
+
+      <div class="resources-grid reveal">
+        <div class="resource-card">
+          <div class="resource-icon" style="background: linear-gradient(135deg, var(--deep-blue), #2a4a7f);">📝</div>
+          <h3>Study Notes</h3>
+          <p>Comprehensive, well-organized notes for each semester curated by top students and faculty.</p>
+          <ul class="resource-list">
+            <li>Semester 1-6 Complete Notes</li>
+            <li>Topic-wise Quick Summaries</li>
+            <li>Mind Maps & Concept Diagrams</li>
+            <li>Downloadable PDF Format</li>
+          </ul>
+        </div>
+
+        <div class="resource-card">
+          <div class="resource-icon" style="background: linear-gradient(135deg, var(--maroon), var(--maroon-light));">📋</div>
+          <h3>Past Papers & Practice</h3>
+          <p>Ace your exams with previous year question papers and model answers.</p>
+          <ul class="resource-list">
+            <li>Last 10 Years Question Papers</li>
+            <li>Model Answer Sheets</li>
+            <li>Important Questions Bank</li>
+            <li>Marking Scheme Guides</li>
+          </ul>
+        </div>
+
+        <div class="resource-card">
+          <div class="resource-icon" style="background: linear-gradient(135deg, var(--gold), #8B6914);">🃏</div>
+          <h3>Flashcards & Quick Review</h3>
+          <p>Quick revision flashcards for key terms, thinkers, and concepts.</p>
+          <ul class="resource-list">
+            <li>500+ Digital Flashcards</li>
+            <li>Key Thinkers & Theories</li>
+            <li>Constitutional Articles</li>
+            <li>Spaced Repetition Ready</li>
+          </ul>
+        </div>
+
+        <div class="resource-card">
+          <div class="resource-icon" style="background: linear-gradient(135deg, #2ecc71, #27ae60);">🎥</div>
+          <h3>Video Lectures</h3>
+          <p>Watch expert-led video lectures covering the entire BA Political Science syllabus.</p>
+          <ul class="resource-list">
+            <li>45+ Hours of Content</li>
+            <li>Faculty-Led Explanations</li>
+            <li>Chapter Timestamps</li>
+            <li>Discussion Q&A Included</li>
+          </ul>
+        </div>
+
+        <div class="resource-card">
+          <div class="resource-icon" style="background: linear-gradient(135deg, #9b59b6, #8e44ad);">🎙️</div>
+          <h3>Podcasts & Audio</h3>
+          <p>Learn on-the-go with curated political science podcasts and audio summaries.</p>
+          <ul class="resource-list">
+            <li>Weekly Current Affairs Analysis</li>
+            <li>Topic Deep Dives</li>
+            <li>Interview with Scholars</li>
+            <li>Audio Book Summaries</li>
+          </ul>
+        </div>
+
+        <div class="resource-card">
+          <div class="resource-icon" style="background: linear-gradient(135deg, #e67e22, #d35400);">📊</div>
+          <h3>Infographics & Data</h3>
+          <p>Visual summaries of complex topics — ideal for quick understanding and revision.</p>
+          <ul class="resource-list">
+            <li>Constitution at a Glance</li>
+            <li>World Political Systems Map</li>
+            <li>Election Data Visualizations</li>
+            <li>Thinker Comparison Charts</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INTERACTIVE ZONE ===== -->
+  <section class="section interactive-zone" id="interactive">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">
+          ⚡ Interactive Zone
+        </div>
+        <h2 class="section-title">Learn by Doing</h2>
+        <p class="section-subtitle">Take quizzes, debate hot topics, and explore political history through an interactive timeline.</p>
+      </div>
+
+      <div class="interactive-tabs reveal">
+        <button class="interactive-tab active" data-panel="quiz-panel">🧠 Quiz Arena</button>
+        <button class="interactive-tab" data-panel="debate-panel">💬 Debate Corner</button>
+        <button class="interactive-tab" data-panel="timeline-panel">📅 Political Timeline</button>
+        <button class="interactive-tab" data-panel="map-panel">🗺️ World Map</button>
+      </div>
+
+      <!-- Quiz Panel -->
+      <div class="interactive-panel active" id="quiz-panel">
+        <div class="quiz-container">
+          <div class="quiz-progress">
+            <div class="quiz-progress-bar">
+              <div class="quiz-progress-fill" id="quizProgressFill" style="width: 0%"></div>
+            </div>
+            <span class="quiz-progress-text" id="quizProgressText">Question 1 of 5</span>
+          </div>
+
+          <div class="quiz-question" id="quizQuestionArea">
+            <!-- Dynamically filled by JS -->
+          </div>
+
+          <div class="quiz-badges" id="quizBadges" style="margin-top: var(--space-xl);">
+            <div class="quiz-badge locked" title="Quiz Starter">🌟</div>
+            <div class="quiz-badge locked" title="Quick Thinker">⚡</div>
+            <div class="quiz-badge locked" title="Political Scholar">🏆</div>
+            <div class="quiz-badge locked" title="Perfect Score">👑</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Debate Panel -->
+      <div class="interactive-panel" id="debate-panel">
+        <div class="debate-container">
+          <div class="debate-topic">
+            <span class="debate-topic-label">🔥 Trending Topic</span>
+            <h3>Should Voting Be Made Compulsory in Democracies?</h3>
+            <p>Explore both sides of this fundamental question about citizen duty versus individual freedom.</p>
+          </div>
+
+          <div class="debate-responses">
+            <div class="debate-response">
+              <div class="debate-response-header">
+                <div class="debate-avatar" style="background: linear-gradient(135deg, var(--deep-blue), #2a4a7f);">AK</div>
+                <div class="debate-response-meta">
+                  <h4>Ananya Krishnan</h4>
+                  <span>2 hours ago · For Compulsory Voting</span>
+                </div>
+              </div>
+              <p>Compulsory voting strengthens democratic legitimacy. In countries like Australia, it has led to higher political awareness and more representative governance. When everyone votes, politicians must appeal to the entire electorate, not just motivated minorities.</p>
+              <div class="debate-response-actions">
+                <button class="debate-action" onclick="this.querySelector('span').textContent = parseInt(this.querySelector('span').textContent) + 1">👍 <span>24</span></button>
+                <button class="debate-action" onclick="this.querySelector('span').textContent = parseInt(this.querySelector('span').textContent) + 1">👎 <span>5</span></button>
+                <button class="debate-action">💬 Reply</button>
+              </div>
+            </div>
+
+            <div class="debate-response">
+              <div class="debate-response-header">
+                <div class="debate-avatar" style="background: linear-gradient(135deg, var(--maroon), #a33d55);">RS</div>
+                <div class="debate-response-meta">
+                  <h4>Rahul Sharma</h4>
+                  <span>1 hour ago · Against Compulsory Voting</span>
+                </div>
+              </div>
+              <p>Forcing citizens to vote violates the fundamental right to freedom of expression, which includes the right to abstain. True democracy must protect individual choice. A better solution would be improving voter education and making voting more accessible.</p>
+              <div class="debate-response-actions">
+                <button class="debate-action" onclick="this.querySelector('span').textContent = parseInt(this.querySelector('span').textContent) + 1">👍 <span>31</span></button>
+                <button class="debate-action" onclick="this.querySelector('span').textContent = parseInt(this.querySelector('span').textContent) + 1">👎 <span>3</span></button>
+                <button class="debate-action">💬 Reply</button>
+              </div>
+            </div>
+
+            <div class="debate-response">
+              <div class="debate-response-header">
+                <div class="debate-avatar" style="background: linear-gradient(135deg, var(--gold), #8B6914);">PS</div>
+                <div class="debate-response-meta">
+                  <h4>Priya Singh</h4>
+                  <span>45 min ago · Middle Ground</span>
+                </div>
+              </div>
+              <p>Perhaps the middle ground is incentivized voting — offering small civic benefits like tax credits for those who vote, rather than penalizing abstention. This preserves freedom while encouraging participation.</p>
+              <div class="debate-response-actions">
+                <button class="debate-action" onclick="this.querySelector('span').textContent = parseInt(this.querySelector('span').textContent) + 1">👍 <span>18</span></button>
+                <button class="debate-action" onclick="this.querySelector('span').textContent = parseInt(this.querySelector('span').textContent) + 1">👎 <span>2</span></button>
+                <button class="debate-action">💬 Reply</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timeline Panel -->
+      <div class="interactive-panel" id="timeline-panel">
+        <div class="timeline-container">
+          <div class="timeline-line"></div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">1215</div>
+              <h4>Magna Carta</h4>
+              <p>The foundational document of English liberty, limiting the power of the king.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">1789</div>
+              <h4>French Revolution</h4>
+              <p>Overthrew the monarchy and established principles of citizenship and inalienable rights.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">1947</div>
+              <h4>Indian Independence</h4>
+              <p>India gained freedom from British colonial rule, beginning its journey as the world's largest democracy.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">1948</div>
+              <h4>Universal Declaration of Human Rights</h4>
+              <p>The UN adopted the UDHR, establishing fundamental human rights to be universally protected.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">1950</div>
+              <h4>Indian Constitution Enacted</h4>
+              <p>The Constitution of India came into effect, making India a sovereign democratic republic.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">1991</div>
+              <h4>End of the Cold War</h4>
+              <p>The dissolution of the Soviet Union marked the end of bipolar world order and the rise of unipolarity.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">2015</div>
+              <h4>Paris Climate Agreement</h4>
+              <p>195 nations agreed to combat climate change — a turning point in global environmental politics.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- World Map Panel -->
+      <div class="interactive-panel" id="map-panel">
+        <div class="world-map-container">
+          <p>Hover over regions to explore different political systems around the world.</p>
+          <div class="map-svg-wrapper" style="position: relative;">
+            <svg viewBox="0 0 900 450" xmlns="http://www.w3.org/2000/svg" id="worldMap">
+              <!-- Simplified World Map Regions -->
+              <!-- North America -->
+              <path class="map-region" data-region="North America" data-system="Federal Presidential Republics & Constitutional Monarchy" data-details="USA: Federal Presidential Republic | Canada: Constitutional Monarchy | Mexico: Federal Presidential Republic"
+                d="M100,60 L200,50 L250,80 L260,120 L230,160 L200,180 L170,200 L140,190 L120,160 L80,140 L70,100 Z"/>
+              <!-- South America -->
+              <path class="map-region" data-region="South America" data-system="Presidential Republics" data-details="Brazil: Federal Presidential Republic | Argentina: Federal Presidential Republic | Chile: Unitary Presidential Republic"
+                d="M180,220 L220,210 L250,240 L260,300 L240,360 L210,390 L190,380 L170,340 L160,280 Z"/>
+              <!-- Europe -->
+              <path class="map-region" data-region="Europe" data-system="Parliamentary Democracies & Republics" data-details="UK: Constitutional Monarchy | France: Semi-Presidential Republic | Germany: Federal Parliamentary Republic"
+                d="M380,60 L440,50 L470,70 L480,100 L460,130 L430,150 L400,140 L370,120 L360,90 Z"/>
+              <!-- Africa -->
+              <path class="map-region" data-region="Africa" data-system="Varied: Republics, Semi-Presidential Systems" data-details="South Africa: Parliamentary Republic | Nigeria: Federal Presidential Republic | Kenya: Presidential Republic"
+                d="M390,170 L440,160 L470,190 L480,250 L460,320 L430,350 L400,340 L380,300 L370,240 Z"/>
+              <!-- Asia -->
+              <path class="map-region" data-region="Asia" data-system="Diverse: Democracies, Communist States, Monarchies" data-details="India: Federal Parliamentary Republic | China: Communist Party-Led State | Japan: Constitutional Monarchy"
+                d="M520,60 L650,50 L720,80 L740,130 L720,180 L670,200 L600,190 L540,160 L500,120 Z"/>
+              <!-- Middle East -->
+              <path class="map-region" data-region="Middle East" data-system="Monarchies, Theocracies & Republics" data-details="Saudi Arabia: Absolute Monarchy | Iran: Theocratic Republic | Turkey: Presidential Republic"
+                d="M480,130 L540,120 L560,150 L540,180 L500,190 L470,170 Z"/>
+              <!-- Oceania -->
+              <path class="map-region" data-region="Oceania" data-system="Parliamentary Democracies" data-details="Australia: Federal Parliamentary Constitutional Monarchy | New Zealand: Unitary Parliamentary Constitutional Monarchy"
+                d="M700,280 L780,270 L820,300 L800,340 L750,350 L710,330 Z"/>
+              <!-- Russia/Central Asia -->
+              <path class="map-region" data-region="Russia & Central Asia" data-system="Federal Semi-Presidential & Presidential Republics" data-details="Russia: Federal Semi-Presidential Republic | Kazakhstan: Presidential Republic"
+                d="M460,40 L520,30 L650,35 L740,50 L730,80 L650,70 L520,60 L470,55 Z"/>
+            </svg>
+            <div class="map-tooltip" id="mapTooltip">
+              <h5 id="tooltipRegion">Region</h5>
+              <p id="tooltipSystem">System</p>
+              <p id="tooltipDetails" style="margin-top: 4px; font-size: 0.75rem;"></p>
+            </div>
+          </div>
+          <div class="map-legend">
+            <div class="map-legend-item"><div class="map-legend-dot" style="background: #3498db;"></div> Democracy</div>
+            <div class="map-legend-item"><div class="map-legend-dot" style="background: #e74c3c;"></div> Communist</div>
+            <div class="map-legend-item"><div class="map-legend-dot" style="background: #f39c12;"></div> Monarchy</div>
+            <div class="map-legend-item"><div class="map-legend-dot" style="background: #9b59b6;"></div> Theocracy</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CAREER PATHWAYS ===== -->
+  <section class="section career-pathways" id="careers">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6 6V5a3 3 0 013-3h2a3 3 0 013 3v1h2a2 2 0 012 2v3.57A22.952 22.952 0 0110 13a22.95 22.95 0 01-8-1.43V8a2 2 0 012-2h2zm2-1a1 1 0 011-1h2a1 1 0 011 1v1H8V5zm1 5a1 1 0 011-1h.01a1 1 0 110 2H10a1 1 0 01-1-1z" clip-rule="evenodd"/><path d="M2 13.692V16a2 2 0 002 2h12a2 2 0 002-2v-2.308A24.974 24.974 0 0110 15c-2.796 0-5.487-.46-8-1.308z"/></svg>
+          Career Pathways
+        </div>
+        <h2 class="section-title">Chart Your Future</h2>
+        <p class="section-subtitle">From civil services to international organizations — discover where Political Science can take you.</p>
+      </div>
+
+      <div class="career-grid reveal">
+        <div class="career-card">
+          <div class="career-card-header blue">
+            <div class="career-card-icon">🏛️</div>
+            <h3>Civil Services (UPSC)</h3>
+          </div>
+          <div class="career-card-body">
+            <p>Political Science is one of the most popular optional subjects for UPSC. Start your IAS/IPS journey here.</p>
+            <div class="career-highlights">
+              <div class="career-highlight">UPSC Syllabus Breakdown</div>
+              <div class="career-highlight">Previous Year Analysis</div>
+              <div class="career-highlight">Strategy & Booklist</div>
+              <div class="career-highlight">Mock Test Series</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="career-card">
+          <div class="career-card-header maroon">
+            <div class="career-card-icon">🌍</div>
+            <h3>NGOs & Think Tanks</h3>
+          </div>
+          <div class="career-card-body">
+            <p>Work with policy research organizations, human rights groups, and international development agencies.</p>
+            <div class="career-highlights">
+              <div class="career-highlight">Internship Listings</div>
+              <div class="career-highlight">Top NGOs to Work With</div>
+              <div class="career-highlight">Policy Research Guide</div>
+              <div class="career-highlight">Proposal Writing Skills</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="career-card">
+          <div class="career-card-header gold">
+            <div class="career-card-icon">📰</div>
+            <h3>Media & Journalism</h3>
+          </div>
+          <div class="career-card-body">
+            <p>Political analysts, journalists, and policy commentators are in high demand across media platforms.</p>
+            <div class="career-highlights">
+              <div class="career-highlight">Political Journalism Basics</div>
+              <div class="career-highlight">Op-Ed Writing Workshop</div>
+              <div class="career-highlight">Media Internships</div>
+              <div class="career-highlight">Digital Media Skills</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Alumni Stories -->
+      <div class="alumni-section reveal">
+        <h3 style="text-align: center; color: var(--deep-blue); margin-bottom: var(--space-xl); font-size: 1.4rem;">🎓 Alumni Success Stories</h3>
+        <div class="alumni-carousel">
+          <div class="alumni-card">
+            <div class="alumni-header">
+              <div class="alumni-avatar">SP</div>
+              <div class="alumni-info">
+                <h4>Sneha Patel</h4>
+                <span>IAS Officer, Batch 2019</span>
+              </div>
+            </div>
+            <blockquote>"PoliSci Hub's structured study materials and debate practice were instrumental in my UPSC preparation. The community support kept me motivated throughout my journey."</blockquote>
+          </div>
+
+          <div class="alumni-card">
+            <div class="alumni-header">
+              <div class="alumni-avatar">AM</div>
+              <div class="alumni-info">
+                <h4>Arjun Mehta</h4>
+                <span>Policy Analyst, NITI Aayog</span>
+              </div>
+            </div>
+            <blockquote>"The research methodology resources and alumni network helped me land my dream role. The platform bridges the gap between theory and real-world policy application."</blockquote>
+          </div>
+
+          <div class="alumni-card">
+            <div class="alumni-header">
+              <div class="alumni-avatar">FK</div>
+              <div class="alumni-info">
+                <h4>Fatima Khan</h4>
+                <span>UN Programme Officer</span>
+              </div>
+            </div>
+            <blockquote>"The international relations resources and Model UN simulations gave me the skills I needed for my career in global governance. This platform is a game-changer for political science students."</blockquote>
+          </div>
+
+          <div class="alumni-card">
+            <div class="alumni-header">
+              <div class="alumni-avatar">RD</div>
+              <div class="alumni-info">
+                <h4>Rohan Desai</h4>
+                <span>Political Journalist, The Wire</span>
+              </div>
+            </div>
+            <blockquote>"The debate forum sharpened my analytical thinking, and the current affairs digest kept me ahead. I attribute much of my journalistic acumen to learning on this platform."</blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMMUNITY & BLOG ===== -->
+  <section class="section community" id="community">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z"/></svg>
+          Community & Blog
+        </div>
+        <h2 class="section-title">Stay Connected & Informed</h2>
+        <p class="section-subtitle">Read student articles, join discussion groups, and stay updated with upcoming events.</p>
+      </div>
+
+      <div class="community-grid reveal">
+        <!-- Blog Cards -->
+        <div class="blog-grid">
+          <div class="blog-card">
+            <div class="blog-card-image" style="background: linear-gradient(135deg, var(--deep-blue), var(--maroon));">🗳️</div>
+            <div class="blog-card-content">
+              <span class="blog-card-tag">Current Affairs</span>
+              <h3>The Rise of Digital Democracy: How Tech is Reshaping Governance</h3>
+              <p>Exploring how digital platforms, e-governance, and social media are transforming political participation worldwide.</p>
+              <span class="blog-card-date">📅 Feb 20, 2026 · 8 min read</span>
+            </div>
+          </div>
+
+          <div class="blog-card">
+            <div class="blog-card-image" style="background: linear-gradient(135deg, var(--maroon), #a33d55);">⚖️</div>
+            <div class="blog-card-content">
+              <span class="blog-card-tag">Analysis</span>
+              <h3>Federalism in India: Challenges and Opportunities in the 21st Century</h3>
+              <p>A deep-dive into Centre-State relations, GST implementation, and the evolving nature of Indian federalism.</p>
+              <span class="blog-card-date">📅 Feb 15, 2026 · 12 min read</span>
+            </div>
+          </div>
+
+          <div class="blog-card">
+            <div class="blog-card-image" style="background: linear-gradient(135deg, var(--gold), #8B6914);">🌐</div>
+            <div class="blog-card-content">
+              <span class="blog-card-tag">International</span>
+              <h3>Understanding Multipolarity: The Shifting Global Power Dynamics</h3>
+              <p>How the rise of China, India, and the EU is creating a new multipolar world order beyond US hegemony.</p>
+              <span class="blog-card-date">📅 Feb 10, 2026 · 10 min read</span>
+            </div>
+          </div>
+
+          <div class="blog-card">
+            <div class="blog-card-image" style="background: linear-gradient(135deg, #2ecc71, #27ae60);">📚</div>
+            <div class="blog-card-content">
+              <span class="blog-card-tag">Student Guide</span>
+              <h3>How I Scored 85% in BA Political Science: Tips & Strategy</h3>
+              <p>A topper's guide to effective study planning, answer writing, and making the most of your university years.</p>
+              <span class="blog-card-date">📅 Feb 5, 2026 · 6 min read</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="community-sidebar">
+          <!-- Events -->
+          <div class="sidebar-card">
+            <h3>📅 Upcoming Events</h3>
+            <div class="event-list">
+              <div class="event-item">
+                <div class="event-date">
+                  <span class="day">5</span>
+                  <span class="month">Mar</span>
+                </div>
+                <div class="event-info">
+                  <h4>Model United Nations</h4>
+                  <p>Annual MUN conference — registrations open</p>
+                </div>
+              </div>
+              <div class="event-item">
+                <div class="event-date">
+                  <span class="day">12</span>
+                  <span class="month">Mar</span>
+                </div>
+                <div class="event-info">
+                  <h4>UPSC Strategy Seminar</h4>
+                  <p>Guest lecture by IAS topper</p>
+                </div>
+              </div>
+              <div class="event-item">
+                <div class="event-date">
+                  <span class="day">20</span>
+                  <span class="month">Mar</span>
+                </div>
+                <div class="event-info">
+                  <h4>Parliamentary Debate</h4>
+                  <p>Inter-college debate competition</p>
+                </div>
+              </div>
+              <div class="event-item">
+                <div class="event-date">
+                  <span class="day">28</span>
+                  <span class="month">Mar</span>
+                </div>
+                <div class="event-info">
+                  <h4>Research Paper Writing</h4>
+                  <p>Workshop on academic publishing</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Discussion Groups -->
+          <div class="sidebar-card">
+            <h3>💬 Discussion Groups</h3>
+            <div class="discussion-list">
+              <div class="discussion-item">
+                <a href="#">Indian Politics & Governance</a>
+                <span class="discussion-count">342</span>
+              </div>
+              <div class="discussion-item">
+                <a href="#">International Relations</a>
+                <span class="discussion-count">218</span>
+              </div>
+              <div class="discussion-item">
+                <a href="#">UPSC Preparation</a>
+                <span class="discussion-count">567</span>
+              </div>
+              <div class="discussion-item">
+                <a href="#">Political Philosophy</a>
+                <span class="discussion-count">156</span>
+              </div>
+              <div class="discussion-item">
+                <a href="#">Current Affairs Weekly</a>
+                <span class="discussion-count">423</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Current Affairs Digest -->
+          <div class="sidebar-card" style="background: linear-gradient(135deg, var(--deep-blue), var(--maroon)); color: var(--white);">
+            <h3 style="color: var(--gold); border-color: rgba(201,168,76,0.3);">⚡ Weekly Digest</h3>
+            <p style="font-size: 0.88rem; color: rgba(255,255,255,0.8); margin-bottom: var(--space-md);">Get curated current affairs summaries every Monday — perfect for exam prep and staying informed.</p>
+            <a href="#newsletter" class="btn btn-primary" style="width: 100%; justify-content: center; font-size: 0.85rem; padding: 10px;">Subscribe Free →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER / CTA ===== -->
+  <section class="section newsletter" id="newsletter">
+    <div class="container">
+      <div class="newsletter-content reveal">
+        <h2>Join the PoliSci Hub Community</h2>
+        <p>Get weekly current affairs digests, study updates, event invitations, and career opportunities — straight to your inbox.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email address" required id="newsletterEmail">
+          <button type="submit">Subscribe →</button>
+        </form>
+        <p class="newsletter-success" id="newsletterSuccess">🎉 Welcome aboard! Check your inbox for a confirmation email.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo" style="margin-bottom: var(--space-sm);">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+              <circle cx="18" cy="18" r="17" stroke="#c9a84c" stroke-width="2"/>
+              <path d="M18 4 L18 32 M10 10 L26 10 M8 18 L28 18 M10 26 L26 26" stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="nav-logo-text">Poli<span>Sci</span> Hub</span>
+          </a>
+          <p>Your comprehensive platform for BA Political Science learning, community, and career growth.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="YouTube">▶</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#about">About</a>
+          <a href="#course-guide">Course Guide</a>
+          <a href="#resources">Resources</a>
+          <a href="#interactive">Interactive Zone</a>
+          <a href="#careers">Careers</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="#">Study Notes</a>
+          <a href="#">Past Papers</a>
+          <a href="#">Flashcards</a>
+          <a href="#">Video Lectures</a>
+          <a href="#">Podcasts</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Community</h4>
+          <a href="#community">Blog</a>
+          <a href="#">Discussion Groups</a>
+          <a href="#">Model UN</a>
+          <a href="#newsletter">Newsletter</a>
+          <a href="#">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 PoliSci Hub. All rights reserved. Made with ❤️ for Political Science students.</span>
+        <div>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
